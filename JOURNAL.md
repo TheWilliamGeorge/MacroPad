@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 15.93h | 8 |
+| Week 1 | Tier 1 | 16.93h | 8 |
 
 ## Contents
 
@@ -178,7 +178,7 @@ I was a little scared to buy from AliExpress but so far they've been super helpf
 
 ### 2026-12-03: Yesterday my PCB arrived, which means that all my parts are now here! Super exciting. I'm going to get soldering at the weekend.
 
-**2h**
+**3h**
 
 Yesterday my PCB arrived, which means that all my parts are now here! Super exciting. I'm going to get soldering at the weekend. 
 
@@ -200,3 +200,5 @@ Super excited to keep working on this soon.
 
 **I'm actually a brick:**
 ![image](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/5bbb77c777aa2c49d7844117051acd862493277eccd3ef22439d49e05ca87a16.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/4b35ac6b18b9e88f8c5e94df99e8033a311da7e546ac0fd85fa2522cfbcc5ab8.png)
