@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 15.43h | 8 |
+| Week 1 | Tier 1 | 15.93h | 8 |
 
 ## Contents
 
@@ -178,7 +178,7 @@ I was a little scared to buy from AliExpress but so far they've been super helpf
 
 ### 2026-12-03: Yesterday my PCB arrived, which means that all my parts are now here! Super exciting. I'm going to get soldering at the weekend.
 
-**1.5h**
+**2h**
 
 Yesterday my PCB arrived, which means that all my parts are now here! Super exciting. I'm going to get soldering at the weekend. 
 
