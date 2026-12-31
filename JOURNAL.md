@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 19.88h | 14 |
+| Week 1 | Tier 1 | 19.4h | 14 |
 
 ## Contents
 
@@ -27,7 +27,7 @@
 11. [2026-12-18: Today I did some more soldering... I'm afraid there isn't much to say about that! I soldered a few more of the pi pico pins, very slowly, although a few of the joints I did today were pretty decent. I](#2026-12-18-today-i-did-some-more-soldering-im-afraid-there-i)
 12. [2026-12-28: Soldering is done!](#2026-12-28-soldering-is-done)
 13. [2026-12-29: The macro pad is working! Almost…](#2026-12-29-the-macro-pad-is-working-almost)
-14. [2026-12-30: So close!](#2026-12-30-so-close)
+14. [2026-12-30: ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​i don't know how to delete these entries! this is meant to be on week](#2026-12-30-i-dont-know-how-to-delete-these-entries-this-is-m)
 
 ## Design
 
@@ -277,23 +277,12 @@ Also, my enclosure parts finally all arrived! So, tomorrow, I will begin buildin
 
 ![IMG_9619](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/64387b908b08b8042eb1c67112df67f1e1607dfaa449a06a3342aa00c04b3f40.jpg)
 
-### 2026-12-30: So close!
+### 2026-12-30: ​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​i don't know how to delete these entries! this is meant to be on week
 
-**0.5h**
+**0.02h**
 
-So close! 
+​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​i don't know how to delete these entries! this is meant to be on week 2! sorry :) ​​​​​​​​​​​​​​​​​​​​​​​​​​
 
-I have almost fully assembled my macro pad!
-The PCB fit into the enclosure PERFECTLY so I did a good job there. The threaded inserts also went in great, heating them with my iron and pushing them in. I only burned myself once! (Side note: hot brass inserts stick to your fingers) 
+![image](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/6f26b49ab214bc71056d42bc8a8c0b67653d058d8a639019bca3767843a1522b.png)
 
-The screws went in well, although one was a little too close to the edge of the case. Couldn’t have moved the hole though, so for now it’s just partially in and anchoring the PCB a little. I might sand back the edges a bit to let it screw in properly. 
-
-The magnets fitted great — I had to tap a couple in with a hammer but they are all well glued in. I stupidly messed up the polarity on 3 of them but that’s okay as it still holds shut. And it might have been a little too tight with them all anyway! (Copium)
-
-Annoyingly, the encoder bases were slightly taller and larger than I expected, so I had to sand back the lid just a tiny bit. But, there was an even bigger problem… the BOOT button on the pi pico sticks up higher than anticipated. Meaning the lid doesn’t close properly! So I’m going to have to VERY CAREFULLY drill a small gap for it in the lid. 
-
-![IMG_9643](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/7a459c06c23fa14bfd31488f6f5e3c8fa0a861e65a115a1dc8d29a128d390b6a.jpg)
-
-![IMG_9638](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/5a0e6fce5b7f2bea3a9a6ddab951ddf2d330ca31a7a401a669db743f78e1f277.jpg)
-
-![IMG_9637](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/46655cf6b173a1d83d8a4de4eb8aee95695a21c7fb15bd0a1e7745d48292d253.jpg)
+![image](https://halflife.hackclub-assets.com/sessions/EBuChAcUkspX5zhs3qEVPUNL9stbHepB/0a546aa27c154a1f41dd616fee8a0b60fc9ff50f26bde580fa2ad8ffc028d6e8.png)
